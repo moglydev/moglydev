@@ -14,12 +14,28 @@
 - **Segurança:** acesso de menor privilégio, gestão de segredos, SBOM e análise de vulnerabilidades
 - **FinOps:** análise e otimização de custos em nuvem
 
-## Projeto
+## Projeto em destaque: SAFER
 
-- **SAFER:** sistema de estacionamento rotativo, feito em equipe. API em NestJS, app Android em Kotlin e painel web em TypeScript. A infraestrutura usa AWS e Terraform, com um ambiente que liga e desliga pela pipeline para gastar menos.
+Sistema de apoio à fiscalização do estacionamento rotativo de Quixadá, feito em equipe. Sou responsável pela infraestrutura e o principal autor da API, do painel e do app.
+
+- **API:** NestJS, PostgreSQL com PostGIS
+- **App Android:** Kotlin, guarda os registros no aparelho quando falta sinal
+- **Painel web:** React e TypeScript
+- **Infraestrutura:** AWS com Terraform, deploy por OIDC e uma pipeline que liga e desliga o ambiente para gastar menos
+
+## Trajetória
+
+| Período | Função | Onde |
+|---|---|---|
+| 2026 até hoje | DevOps / Cloud Engineer | Empresa de tecnologia |
+| 2024 a 2026 | DevOps / SRE Engineer | Safe2Net |
+| 2024 a 2025 | Desenvolvedor Fullstack e DevOps | Freelancer |
+| 2024 e 2025 | Mentor de Comunicação, Residência em TIC 20 | IFCE |
+| 2022 a 2023 | Desenvolvedor Web | GREat, UFC |
+| 2020 a 2022 | Desenvolvedor Web Jr. | Freelancer |
+
+**Formação:** Sistemas de Informação na UFC Quixadá (em andamento) e Engenharia de Plataforma pela CESAR School (2025).
 
 ## Tecnologias
 
-`AWS` `Kubernetes` `Terraform` `Argo CD` `Helm` `Docker` `GitHub Actions` `OpenTelemetry` `New Relic` `Linux` `TypeScript` `Node.js` `React` `Python`
-
-Estudante de Sistemas de Informação na UFC, em Quixadá, Ceará.
+`AWS` `Kubernetes` `Terraform` `Argo CD` `Helm` `Docker` `GitHub Actions` `OpenTelemetry` `New Relic` `Linux` `TypeScript` `Node.js` `React` `Python` `Kotlin`
