@@ -29,7 +29,7 @@ Sistema de apoio à fiscalização do estacionamento rotativo de Quixadá, feito
 |---|---|---|
 | 2026 até hoje | DevOps / Cloud Engineer | Empresa de tecnologia |
 | 2024 a 2026 | DevOps / SRE Engineer | Safe2Net |
-| 2024 a 2025 | Desenvolvedor Fullstack e DevOps | Freelancer |
+| 2024 até hoje | Desenvolvedor Fullstack e DevOps | Freelancer, nas horas vagas |
 | 2024 e 2025 | Mentor de Comunicação, Residência em TIC 20 | IFCE |
 | 2022 a 2023 | Desenvolvedor Web | GREat, UFC |
 | 2020 a 2022 | Desenvolvedor Web Jr. | Freelancer |
